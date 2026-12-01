@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetCare | Cuidado de mascotas</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+<a href="#inicio"><img src="logo-petcare.png" class="logo" alt="PetCare"></a>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#perros">Perros</a>
+<a href="#gatos">Gatos</a>
+<a href="#alimentacion">Alimentación</a>
+<a href="#salud">Salud</a>
+<a href="#higiene">Higiene</a>
+<a href="#veterinarias">Veterinarias</a>
+<a href="#contacto">Contacto</a>
+</nav>
+<input type="search" id="buscar" placeholder="🔍 Buscar...">
+</header>
+
+<section id="inicio" class="bienvenida">
+<div class="texto-bienvenida">
+<img src="logo-petcare.png" class="logo-bienvenida" alt="PetCare">
+<h1>Bienvenido a PetCare <img src="imagenes/huellas.png" class="huellitas" alt="Huellitas"></h1>
+<p>Información, consejos y recomendaciones para cuidar y hacer feliz a tu mascota.</p>
+<a href="#informacion" class="boton">Explora ahora →</a>
+</div>
+<img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?w=1200&auto=format&fit=crop" class="imagen-principal" alt="Mascota descansando">
+</section>
+
+<main id="informacion">
+<h2>Guías para cuidar a tu mascota</h2>
+<p>Selecciona una categoría para conocer más información.</p>
+
+<details id="perros" class="seccion">
+<summary><img src="imagenes/perrologo.png" class="icono" alt="">Perros</summary>
+<h3>Alimentación</h3>
+<p>Los perros necesitan una alimentación adecuada según su edad y tamaño. Deben tener agua fresca y evitar alimentos como chocolate, cebolla y uvas.</p>
+<h3>Actividad física</h3>
+<p>Es importante pasearlos diariamente, jugar con ellos y proporcionarles juguetes para mantenerse activos.</p>
+<h3>Salud</h3>
+<p>Mantén sus vacunas al día y realiza revisiones veterinarias para prevenir enfermedades.</p>
+</details>
+
+<details id="gatos" class="seccion">
+<summary><img src="imagenes/gatologo.png" class="icono" alt="">Gatos</summary>
+<h3>Alimentación</h3>
+<p>Los gatos necesitan alimento especial, agua limpia y porciones adecuadas.</p>
+<h3>Entretenimiento</h3>
+<p>Proporciona juguetes, rascadores y espacios donde puedan jugar y descansar.</p>
+<h3>Cuidados</h3>
+<p>Mantén limpio su arenero y procura que tengan un ambiente seguro y tranquilo.</p>
+</details>
+
+<details id="alimentacion" class="seccion">
+<summary><img src="imagenes/alimento.png" class="icono" alt="">Alimentación</summary>
+<h3>Alimentos saludables</h3>
+<p>Cada mascota necesita una dieta adecuada según su especie, edad y tamaño.</p>
+<h3>Recomendaciones</h3>
+<p>Ofrece agua fresca, controla las porciones y evita alimentos que puedan ser tóxicos.</p>
+</details>
+
+<details id="salud" class="seccion">
+<summary><img src="imagenes/salud.png" class="icono icono-salud" alt="">Salud</summary>
+<h3>Vacunación</h3>
+<p>Las vacunas ayudan a prevenir enfermedades y proteger la salud de las mascotas.</p>
+<h3>Prevención</h3>
+<p>Realiza revisiones veterinarias y mantén al día la desparasitación.</p>
+<h3>Señales de alerta</h3>
+<p>Si tu mascota presenta dificultades para respirar, convulsiones o debilidad extrema, busca atención veterinaria inmediata.</p>
+</details>
+
+<details id="higiene" class="seccion">
+<summary><img src="imagenes/higiene.png" class="icono" alt="">Higiene</summary>
+<h3>Baño</h3>
+<p>Utiliza productos especiales para mascotas y consulta la frecuencia de baño adecuada.</p>
+<h3>Cepillado</h3>
+<p>Cepilla regularmente su pelaje para eliminar pelo suelto y mantenerlo limpio.</p>
+<h3>Dientes y uñas</h3>
+<p>Revisa sus dientes y uñas para prevenir problemas de salud.</p>
+</details>
+
+<details id="veterinarias" class="seccion">
+<summary><img src="imagenes/ubicacion.png" class="icono" alt="">Veterinarias</summary>
+<h3>Elegir una clínica</h3>
+<p>Busca una veterinaria de confianza que cuente con profesionales capacitados.</p>
+<h3>Consultas</h3>
+<p>Lleva la cartilla de vacunación y explica los síntomas de tu mascota.</p>
+<h3>Emergencias</h3>
+<p>Ante una emergencia, busca atención veterinaria inmediatamente.</p>
+</details>
+
+<details id="contacto" class="seccion">
+<summary><img src="imagenes/contactologo.png" class="icono" alt="">Contacto</summary>
+<h3>Contáctanos</h3>
+<p>¿Tienes alguna duda o sugerencia? Completa el siguiente formulario.</p>
+<form id="formulario">
+<input type="text" name="nombre" placeholder="Nombre" required>
+<input type="email" name="correo" placeholder="Correo electrónico" required>
+<select name="motivo" required>
+<option value="">Motivo de contacto</option>
+<option>Perros</option><option>Gatos</option>
+<option>Alimentación</option><option>Salud</option>
+<option>Higiene</option><option>Otro</option>
+</select>
+<textarea name="mensaje" placeholder="Escribe tu mensaje" rows="5" required></textarea>
+<button type="submit">Enviar mensaje 📧</button>
+</form>
+<p class="aviso">Se abrirá Gmail con tu mensaje preparado. Deberás presionar Enviar para completar el proceso.</p>
+</details>
+</main>
+
+<footer>
+<img src="logo-petcare.png" class="logo" alt="PetCare">
+<p>© 2026 PetCare</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
